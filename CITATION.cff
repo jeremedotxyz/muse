@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this guide. Prices and limits move fast — verify against the live docs before spending money."
+title: "muse: the ultimate guide to muse"
+authors:
+  - family-names: "Abernathy"
+    given-names: "Jereme"
+version: 0.1.0
+date-released: 2026-12-06
+type: software
+repository-code: "https://github.com/jeremedotxyz/muse"
+keywords:
+  - muse
+  - meta
+  - ai agent
+  - spark
+  - wonder
+  - guide
